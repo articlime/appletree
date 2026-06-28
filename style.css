@@ -1,0 +1,1 @@
+body{text-align:center;font-family:Arial;background:#87CEEB}#game{position:relative;height:500px;background:#9be07a;overflow:hidden}#tree{position:absolute;left:50%;top:120px;transform:translateX(-50%);font-size:140px}.apple{position:absolute;font-size:30px;cursor:pointer}
